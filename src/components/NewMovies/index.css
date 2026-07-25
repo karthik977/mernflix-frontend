@@ -1,0 +1,30 @@
+.new-movies-container{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    min-height:100vh;
+    background-color: #2b0a0a;
+}
+.stream{
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  padding:5px;
+  width:100%;
+  background-color: #2b0a0a;
+}
+.stream-para{
+    text-align:center;
+    background-color:#800020;
+    color: #f5c542;  
+    font-size:25px;
+    width:25%;
+    font-family:cursive;
+    border-radius:15px;
+}
+.bg-new-movie{
+    background-color: #2b0a0a;
+}

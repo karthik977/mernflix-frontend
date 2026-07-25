@@ -1,0 +1,14 @@
+.not-found{
+    background-color:brown;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+.not-found-para{
+    color:goldenrod;
+    font-family:cursive;
+    font-size:30px;
+
+}

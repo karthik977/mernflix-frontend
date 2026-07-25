@@ -1,0 +1,42 @@
+.form-style{
+    background-color:lightgray;
+    text-align:center;
+    border-radius:25px;
+    padding:50px;
+    box-shadow:5px;
+}
+.login-element{
+    background-image:url("C:\Users\KARTHIK\Downloads\ChatGPT Image Jan 19, 2026, 02_19_31 PM.png");
+    background-size: cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+  
+    height:100vh;
+}
+.label-element{
+    font-family:Arial, Helvetica, sans-serif;
+    color:darkred;
+    font-size:18px;
+    font-weight:bold;
+    margin-right:3px;
+}
+.button{
+    background-color:blue;
+    border-width:0px;
+    border-radius:15px;
+    color:white;
+    padding:5px
+
+}
+.form-container{
+    margin-bottom:5px;
+    padding:3px;
+}
+.input-element{
+    border-radius:8px;
+    border-width:1px;
+    color:white;    
+    background-color:transparent;
+}
